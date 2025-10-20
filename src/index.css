@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+*,
+body {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+}
+
+@theme {
+  --color-blue100: hsl(203, 25%, 90%);
+  --color-blue300: hsl(203, 28%, 79%);
+  --color-blue400: hsl(203, 22%, 55%);
+  --color-blue800: hsl(205, 30%, 27%);
+  --color-blue950: hsl(206, 45%, 15%);
+  --color-grey50: hsl(0, 0%, 99%);
+  --color-orange400: hsl(37, 98%, 54%);
+}
