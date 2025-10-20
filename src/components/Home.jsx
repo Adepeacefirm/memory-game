@@ -225,7 +225,7 @@ const Home = () => {
               />
             </svg>
           </header>
-          <main className="bg-white w-[85%] mx-auto rounded-xl p-5">
+          <main className="bg-white w-[85%] sm:w-[70%] lg:w-[40%] mx-auto rounded-xl p-5">
             <div>
               <p className="text-blue400 mb-2 text-sm">Select Theme</p>
               <div className="flex items-center gap-3">
